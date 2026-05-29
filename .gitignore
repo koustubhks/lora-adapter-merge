@@ -1,0 +1,11 @@
+checkpoints/
+models/
+wandb/
+__pycache__/
+*.pyc
+*.bin
+*.safetensors
+*.pt
+*.pth
+.env
+
